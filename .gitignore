@@ -1,0 +1,87 @@
+helper.txt
+# =========================
+# 🌐 WordPress Core
+# =========================
+# Ignore tout le cœur de WordPress (tu installes via wp-cli ou composer)
+wordpress/
+wp-admin/
+wp-includes/
+
+# Fichiers à la racine du core
+index.php
+license.txt
+readme.html
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config-sample.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+
+# =========================
+# ⚙️ Configuration
+# =========================
+# Ton fichier de configuration personnel
+wp-config.php
+wp-config-local.php
+
+# =========================
+# 📦 Dépendances / outils
+# =========================
+node_modules/
+vendor/
+*.log
+*.sql
+*.tar.gz
+*.zip
+*.bak
+.DS_Store
+Thumbs.db
+
+# =========================
+# 📁 Uploads et médias
+# =========================
+wp-content/uploads/
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+wp-content/ai1wm-backups/
+wp-content/wflogs/
+wp-content/debug.log
+
+# =========================
+# 🎨 Thèmes et plugins
+# =========================
+# Garde ton thème et plugins développés maison
+# Ignore les autres
+
+# Tous les thèmes sauf ton thème custom
+wp-content/themes/*
+!wp-content/themes/mon-theme/
+
+# Tous les plugins sauf ton plugin custom
+wp-content/plugins/*
+!wp-content/plugins/mon-plugin/
+
+# =========================
+# 🧰 Environnements
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# 🧑‍💻 IDE & systèmes
+# =========================
+.idea/
+.vscode/
+*.code-workspace
+.sass-cache/
+.cache/
